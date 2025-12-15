@@ -1,0 +1,100 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        
+        body {
+            padding: 20px;
+            background-image: url(images.jpeg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-blend-mode: darken;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            color: rgba(255, 255, 255, 0.788);
+            margin-bottom: 10px;
+            background-color: rgb(184, 196, 201);
+        }
+        h2 {
+            font-size: 25px;
+            margin-bottom: 15px;
+            color: rgba(255, 255, 255, 0.788);
+            background-color: green;
+        }
+        .atom {
+            color: green;
+            font-style: italic;
+        }
+
+        p {
+            color: Green;
+            background-color: rgb(184, 196, 201);
+        }
+        
+        .filter-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 30px;
+            
+        }
+        
+        button {
+            padding: 10px 20px;
+            border: none;
+            background: rgba(255, 255, 255, 0.788);
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        
+        .active {
+            background: green;
+            color: white;
+        }
+        
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .item {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            opacity: 1;
+            transition: all 0.3s ease;
+        }
+        
+        .item.hidden {
+            display: none;
+        }
+        
+        .item h3 {
+            color: #333;
+            margin-bottom: 5px;
+        }
+        
+        .item .price {
+            color: #8B4513;
+            font-weight: bold;
+            font-size: 18px;
+            margin: 10px 0;
+        }
+        
+        .item .desc {
+            color: #666;
+            font-size: 14px;
+        }

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1><b><span class="atom">Hatom</span> Cuisine</b> </h1>
+        <h2>Menu</h2>
+        <p><i>“Taste That Feels Like Home.”</i></p>
+    </header>
+    
+    <div class="filter-buttons">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="breakfast">Breakfast</button>
+        <button data-filter="lunch">Lunch</button>
+        <button data-filter="dinner">Dinner</button>
+        <button data-filter="gritters">Gritters</button>
+    </div>
+    
+    <div class="menu">
+        <!-- Breakfast Items -->
+        <div class="item" data-category="breakfast">
+            <h3>Moi Moi and Pap</h3>
+            <div class="price">$9</div>
+            <div class="desc">Grounded Beans and Corn Pudding.  <img src="moi.jpeg" alt="" width="300px" height="110px"></div>
+        </div>
+        
+        <div class="item" data-category="breakfast">
+            <h3>Bread and Egg</h3>
+            <div class="price">$8</div>
+            <div class="desc">Bread with Fried or Boiled Egg. <img src="bread.jpeg" alt="" width="300px" height="110px"></div>
+        </div>
+        
+        <!-- Lunch Items -->
+        <div class="item" data-category="lunch">
+            <h3>Pounded Yam and Egusi</h3>
+            <div class="price">$15</div>
+            <div class="desc">Pounded Yam and Melon Soup. <img src="p yam.jpeg" width="300px" height="110px" alt=""></div>
+        </div>
+        
+        <div class="item" data-category="lunch">
+            <h3>Amala and Efo</h3>
+            <div class="price">$13</div>
+            <div class="desc">Yam/Cassava flour dough and Vegetable Soup. <img src="efo.jpeg" alt="" width="300px" height="110px"></div>
+        </div>
+        
+        <!-- Dinner Items -->
+        <div class="item" data-category="dinner">
+            <h3> Rice and Chicken</h3>
+            <div class="price">$26</div>
+            <div class="desc">Any kind of rice(Jollof, White, Ofada and Friedrice) and Chicken. <img src="rice.jpeg" alt="" width="300px" height="110px"></div>
+        </div>
+        
+        <div class="item" data-category="dinner">
+            <h3>Spaghetti Bolognese</h3>
+            <div class="price">$18</div>
+            <div class="desc">Spaghetti Bolognese. <img src="spag.jpeg" alt="" width="300px" height="110px"></div>
+        </div>
+        
+        <!-- Gritters Items -->
+        <div class="item" data-category="gritters">
+            <h3>Chicken and Chips</h3>
+            <div class="price">$9</div>
+            <div class="desc">Chicken and Chips. <img src="chips.jpeg" alt="" width="300px" height="110px"></div>
+        </div>
+        
+        <div class="item" data-category="gritters">
+            <h3>Small Chops</h3>
+            <div class="price">$7</div>
+            <div class="desc">Puff Puff, Donut, and more.. <img src="chops.jpeg" alt="" width="300px" height="110px"></div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
